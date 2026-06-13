@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.controller.MainController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Label fx:id="statusLabel" text="Browsing as Visitor" HBox.hgrow="ALWAYS"/>
+        <Region HBox.hgrow="ALWAYS" />
+        <Button fx:id="deleteResButton" text="Delete Selected User" onAction="#handleDeleteUser" visible="false" textFill="red"/>
+        <ComboBox fx:id="languageBox" prefWidth="120.0" />
+        <Button fx:id="loginButton" text="Log In" onAction="#handleAuth"/>
+        <Button text="Open Chat" onAction="#handleOpenChat"/>
+    </HBox>
+    <Label text="Available Restaurants" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    <ListView fx:id="restaurantList" VBox.vgrow="ALWAYS" prefHeight="300"/>
+</VBox>
